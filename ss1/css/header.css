@@ -245,7 +245,7 @@
   display: none;
 }
 
-@media (max-width: 1120px) {
+@media (max-width: 1360px) {
   .primary-nav {
     display: none;
   }
@@ -258,6 +258,9 @@
 }
 
 @media (max-width: 640px) {
+  .site-nav-bar__inner, .header-actions { gap: 6px; }
+  .site-nav-bar .brand-logo__tag { display: none; }
+  .cart-trigger { padding-inline: 7px; }
   .announcement-bar__meta {
     display: none;
   }

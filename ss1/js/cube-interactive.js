@@ -261,7 +261,8 @@
         '  <span class="badge badge--cyan">14mm Modular Induction</span>' +
         '  <span class="badge badge--emerald">+$' + charity + ' (10%) To Charity</span>' +
         '</div>' +
-        '<h1 style="font-size:clamp(1.8rem,3vw,2.45rem);">Cube Water Pipe with Modular Induction Top</h1>' +
+        '<h1 style="font-size:clamp(1.8rem,3vw,2.45rem);">CUBE-1 Modular Water Pipe Concept</h1>' +
+        '<p><strong>Concept preview.</strong> Configuration and performance figures are design targets pending engineering verification. Prices are illustrative.</p>' +
         '<p style="color:var(--text-secondary);margin-top:10px;font-size:0.96rem;">Heavy-wall 5 mm PMMA clear acrylic cube, CNC 6061-T6 crimson anodized lid, IP68 16-color RGB puck, 1.5 m coiled hose, and a drop-in 14mm sealed electromagnetic induction heating head.</p>' +
         '<div class="pdp-price-bar">' +
         '  <span class="pdp-price">$' + total.toFixed(2) + '</span>' +

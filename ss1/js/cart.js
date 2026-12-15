@@ -124,7 +124,7 @@
   function updateHeaderBadge() {
     var totals = getTotals();
     var badge = document.getElementById('header-cart-count');
-    if (badge) badge.textContent = String(totals.count);
+    if (badge) badge.textContent = totals.count > 99 ? '99+' : String(totals.count);
     var pill = document.getElementById('drawer-count-pill');
     if (pill) pill.textContent = String(totals.count);
   }
@@ -144,7 +144,7 @@
         '<div class="cart-empty">' +
         '  <div style="font-size:2.2rem;margin-bottom:10px;opacity:0.45;">&#9635;</div>' +
         '  <h3 style="margin-bottom:8px;">Your gear bag is empty</h3>' +
-        '  <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:18px;">Explore the CUBE-1 modular induction pipe, Toker Pokers, dab rigs, and hookah hardware. 10% of every order supports freedom.</p>' +
+        '  <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:18px;">Explore the CUBE-1 modular induction pipe, Toker Pokers, dab rigs, and hookah hardware. Demo prices and giving estimates are illustrative.</p>' +
         '  <a href="cube-1.html" class="btn btn-primary btn-sm">Inspect CUBE-1 Flagship</a>' +
         '</div>';
       footer.innerHTML = '';
@@ -205,7 +205,7 @@
       '<div class="cart-summary-row"><span>Shipping</span><span class="mono">' + freeShipNote + '</span></div>' +
       '<div class="cart-summary-row" style="color:#34D399;"><span>10% Charity Impact</span><span class="mono">' + formatMoney(totals.charity) + '</span></div>' +
       '<div class="cart-summary-row cart-summary-row--total"><span>Total</span><span class="mono">' + formatMoney(totals.total) + '</span></div>' +
-      '<button type="button" class="btn btn-primary btn-lg" id="cart-checkout-btn" style="width:100%;">Proceed to Checkout &rarr;</button>';
+      '<button type="button" class="btn btn-primary btn-lg" id="cart-checkout-btn" style="width:100%;">Email Cart Inquiry &rarr;</button>';
 
     // Bind item controls
     body.querySelectorAll('[data-qty-idx]').forEach(function (btn) {

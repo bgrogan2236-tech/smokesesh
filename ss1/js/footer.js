@@ -35,7 +35,7 @@
       '        <li><a href="dab-hookah.html">Dab Rigs &amp; 14mm Parts</a></li>' +
       '        <li><a href="dab-hookah.html#hookah-section">Hookah Bowls, HMDs &amp; Hoses</a></li>' +
       '        <li><a href="vapes.html">510 &amp; Portable Vapes</a></li>' +
-      '        <li><a href="vapes.html#wholesale">Dispensary Wholesale</a></li>' +
+      '        <li><a href="wholesale.html">Wholesale Partnerships</a></li>' +
       '      </ul>' +
       '    </div>' +
       '    <div>' +
@@ -46,19 +46,15 @@
       '        <li><a href="impact.html">Charity Impact &amp; Ledger</a></li>' +
       '        <li><a href="support.html">Cleaning &amp; Care Guide</a></li>' +
       '        <li><a href="support.html#faq-section">Technical FAQ</a></li>' +
+      '        <li><a href="about.html">About Brian, Matt &amp; Indy</a></li>' +
+      '        <li><a href="manufacturing.html">Manufacturing Partners</a></li>' +
       '        <li><a href="support.html#contact-section">Wholesale &amp; Support</a></li>' +
       '      </ul>' +
       '    </div>' +
       '    <div>' +
       '      <div class="footer-col__title">Join The Sesh Dispatch</div>' +
-      '      <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:12px;">Drop alerts for CUBE-1 batches, new Toker Poker runs, and quarterly charity donation reports.</p>' +
-      '      <form class="footer-newsletter" id="footer-newsletter-form">' +
-      '        <div class="footer-newsletter__row">' +
-      '          <label for="footer-email" class="sr-only">Email address</label>' +
-      '          <input type="email" id="footer-email" class="footer-input" placeholder="you@domain.com" required>' +
-      '          <button type="submit" class="btn btn-primary btn-sm">Join</button>' +
-      '        </div>' +
-      '      </form>' +
+      '      <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:12px;">Ask to receive CUBE-1 concept and launch updates by email.</p>' +
+      '      <a href="launch.html">Request launch updates</a>' +
       '      <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;">' +
       '        <span class="badge badge--crimson">21+ Adult Only</span>' +
       '        <span class="badge badge--cyan">USB-C Pass-Through</span>' +
@@ -66,7 +62,7 @@
       '    </div>' +
       '  </div>' +
       '  <div class="footer-compliance">' +
-      '    <p class="footer-compliance__text"><strong>21+ Age Compliance &amp; Intended Use:</strong> This demo is intended for adults 21 years of age or older for legal botanical, aromatherapy, and tobacco-alternative use. Always clean lifted-out titanium/quartz cups with isopropyl alcohol, and clean optical PMMA acrylic tanks with warm soapy water only.</p>' +
+      '    <p class="footer-compliance__text"><strong>21+ Age Compliance &amp; Intended Use:</strong> This demo is intended for adults 21 years of age or older in places where use is lawful. Always clean lifted-out titanium/quartz cups with isopropyl alcohol, and clean optical PMMA acrylic tanks with warm soapy water only.</p>' +
       '    <button type="button" class="btn btn-ghost btn-sm" id="reset-age-gate-btn">Reset 21+ Gate</button>' +
       '  </div>' +
       '  <div class="footer-bottom">' +
@@ -74,18 +70,6 @@
       '    <span class="mono" style="font-size:0.75rem;"><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a> &middot; <a href="mailto:Matt@MattyJacks.com">Matt@MattyJacks.com</a></span>' +
       '  </div>' +
       '</div>';
-
-    var form = document.getElementById('footer-newsletter-form');
-    if (form) {
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        var input = document.getElementById('footer-email');
-        if (input && input.value.trim()) {
-          if (SS.Toast) SS.Toast.show('Demo signup complete. Your email was not sent.');
-          input.value = '';
-        }
-      });
-    }
 
     var resetBtn = document.getElementById('reset-age-gate-btn');
     if (resetBtn) {

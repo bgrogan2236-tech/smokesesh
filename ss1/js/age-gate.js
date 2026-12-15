@@ -85,7 +85,7 @@
       '    <div class="age-gate-stamp" aria-hidden="true">21+</div>' +
       '    <div class="age-gate-brand">SmokeSesh Hardware • Freedom Through Craft</div>' +
       '    <h2 class="age-gate-title" id="age-gate-title">Age Verification Required</h2>' +
-      '    <p class="age-gate-desc">You must be <strong>21 years of age or older</strong> (or the legal smoking accessory purchase age in your jurisdiction) to enter SmokeSesh and browse water pipes, induction heaters, dab hardware, hookah gear, and vape devices.</p>' +
+      '    <p class="age-gate-desc">You must be <strong>21 years of age or older</strong> and meet any higher age requirement in your jurisdiction to enter SmokeSesh and browse water pipes, induction heaters, dab hardware, hookah gear, and vape devices.</p>' +
       '    <div class="age-gate-actions">' +
       '      <button type="button" class="btn btn-primary btn-lg" id="age-gate-confirm">I Am 21 or Older — Enter SmokeSesh</button>' +
       '      <button type="button" class="btn btn-ghost" id="age-gate-deny">I Am Under 21 — Exit</button>' +
@@ -101,7 +101,7 @@
       '      <button type="submit" class="btn btn-cyan" style="width:100%;">Verify Date of Birth</button>' +
       '    </form>' +
       '    <div class="age-gate-error" id="age-gate-error" role="alert"></div>' +
-      '    <p class="age-gate-legal">10% of every SmokeSesh purchase funds freedom, expungement, and community relief charities. By entering, you certify you are 21+ and agree to our terms. All hardware is intended strictly for legal botanical and aromatherapy use.</p>' +
+      '    <p class="age-gate-legal">You are entering the SmokeSesh concept storefront. By entering, you certify you are 21+ and agree to our terms. Follow local laws and keep hardware away from children and pets.</p>' +
       '  </div>' +
       '  <div class="age-gate-restricted">' +
       '    <div class="age-gate-stamp" aria-hidden="true">STOP</div>' +
@@ -130,7 +130,7 @@
     confirmBtn.addEventListener('click', function () {
       saveVerification('self-confirm');
       removeOverlay();
-      if (SS.Toast) SS.Toast.show('21+ age verified. Welcome to SmokeSesh.');
+      if (SS.Toast) SS.Toast.show('Age confirmed for this demo. Welcome to SmokeSesh.');
     });
 
     denyBtn.addEventListener('click', function () {
@@ -170,7 +170,7 @@
       }
       saveVerification('dob');
       removeOverlay();
-      if (SS.Toast) SS.Toast.show('Date of birth verified (21+). Welcome to SmokeSesh.');
+      if (SS.Toast) SS.Toast.show('Age check complete for this demo. Welcome to SmokeSesh.');
     });
 
     // Trap keyboard focus inside the gate while locked
