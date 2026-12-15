@@ -1,0 +1,171 @@
+/* ==========================================================================
+   21+ Mandatory Age Gate Overlay & Scroll Lock
+   ========================================================================== */
+
+.age-gate-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-age-gate);
+  background: rgba(6, 7, 10, 0.92);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.age-gate-card {
+  width: 100%;
+  max-width: 520px;
+  background: linear-gradient(180deg, #161922 0%, #101218 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-xl);
+  padding: 36px 32px;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.85), 0 0 60px rgba(217, 38, 56, 0.14);
+  position: relative;
+  text-align: center;
+}
+
+.age-gate-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 36px;
+  right: 36px;
+  height: 3px;
+  border-radius: 0 0 6px 6px;
+  background: linear-gradient(90deg, var(--crimson), var(--cyan));
+}
+
+.age-gate-stamp {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  border-radius: var(--radius-lg);
+  background: rgba(217, 38, 56, 0.14);
+  border: 2px solid var(--crimson);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  box-shadow: 0 0 28px rgba(217, 38, 56, 0.35);
+}
+
+.age-gate-brand {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.age-gate-title {
+  font-size: 1.7rem;
+  margin-bottom: 12px;
+}
+
+.age-gate-desc {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 24px;
+}
+
+.age-gate-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.age-gate-dob-toggle {
+  margin-top: 14px;
+  font-size: 0.84rem;
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.age-gate-dob-panel {
+  margin-top: 18px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-obsidian);
+  border: 1px solid var(--border-subtle);
+  text-align: left;
+  display: none;
+}
+
+.age-gate-dob-panel.is-open {
+  display: block;
+}
+
+.age-gate-dob-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 12px;
+}
+
+.age-gate-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-medium);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  text-align: center;
+}
+
+.age-gate-input:focus {
+  outline: none;
+  border-color: var(--cyan);
+}
+
+.age-gate-error {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-xs);
+  background: rgba(217, 38, 56, 0.16);
+  border: 1px solid rgba(217, 38, 56, 0.45);
+  color: #FCA5A5;
+  font-size: 0.84rem;
+  display: none;
+}
+
+.age-gate-error.is-visible {
+  display: block;
+}
+
+.age-gate-legal {
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.age-gate-restricted {
+  display: none;
+}
+
+.age-gate-card.is-restricted .age-gate-main {
+  display: none;
+}
+
+.age-gate-card.is-restricted .age-gate-restricted {
+  display: block;
+}
+
+@media (max-width: 520px) {
+  .age-gate-card {
+    padding: 28px 20px;
+  }
+}

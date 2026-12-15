@@ -1,0 +1,244 @@
+/* ==========================================================================
+   Subpages — Shop Filters, Toker Poker Anatomy, Compatibility, Impact, FAQ
+   ========================================================================== */
+
+.page-hero {
+  padding-top: 48px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: linear-gradient(180deg, rgba(217, 38, 56, 0.08) 0%, transparent 100%);
+}
+
+.page-hero--emerald {
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.09) 0%, transparent 100%);
+}
+
+.page-hero--cyan {
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.08) 0%, transparent 100%);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.breadcrumb a:hover {
+  color: var(--text-primary);
+}
+
+/* Shop Filter Bar */
+.shop-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding: 18px 20px;
+  background: var(--bg-charcoal);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-tab {
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: var(--bg-obsidian);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+}
+
+.filter-tab:hover {
+  color: var(--text-primary);
+  border-color: var(--border-medium);
+}
+
+.filter-tab.is-active {
+  background: var(--crimson);
+  color: #FFFFFF;
+  border-color: var(--crimson);
+}
+
+.shop-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Quick View Modal */
+.qv-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+  padding: 28px;
+}
+
+@media (max-width: 720px) {
+  .qv-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.qv-media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-obsidian);
+  aspect-ratio: 4 / 3;
+}
+
+.qv-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.qv-specs {
+  margin-block: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+/* Toker Poker Anatomy Selector */
+.anatomy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+@media (max-width: 860px) {
+  .anatomy-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.anatomy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.anatomy-btn {
+  text-align: left;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background: var(--bg-charcoal);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+}
+
+.anatomy-btn.is-active,
+.anatomy-btn:hover {
+  border-color: var(--crimson);
+  background: var(--bg-elevated);
+}
+
+/* Impact Calculator & Transparency Table */
+.impact-calc {
+  background: var(--bg-charcoal);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  border-radius: var(--radius-xl);
+  padding: 32px;
+}
+
+.range-slider {
+  width: 100%;
+  accent-color: var(--emerald);
+  cursor: pointer;
+}
+
+.ledger-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-charcoal);
+}
+
+.ledger-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+
+.ledger-table th,
+.ledger-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.9rem;
+}
+
+.ledger-table th {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  background: var(--bg-elevated);
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-item {
+  border-radius: var(--radius-md);
+  background: var(--bg-charcoal);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.faq-item__trigger {
+  width: 100%;
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.faq-item__trigger:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.faq-item__body {
+  display: none;
+  padding: 0 22px 18px;
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+.faq-item.is-open .faq-item__body {
+  display: block;
+}
+
+.faq-item.is-open {
+  border-color: rgba(217, 38, 56, 0.4);
+}

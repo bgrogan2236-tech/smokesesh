@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Hardware &amp; Accessories | SmokeSesh</title>
+  <meta name="description" content="Browse the complete SmokeSesh catalog: CUBE-1 induction kits, 20mm titanium &amp; quartz cups, Toker Pokers, 14mm dab rigs, hookah HMDs &amp; hoses, and 510 vapes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/age-gate.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Shop All</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;">
+          <div>
+            <span class="badge badge--emerald" style="margin-bottom:12px;">10% of Every Item Funds Charity</span>
+            <h1 class="section-title">SmokeSesh Complete Catalog</h1>
+            <p class="section-subtitle">Filter across CUBE-1 modular systems, Toker Pokers, 14mm dab rigs &amp; parts, hookah hardware, and USB-C vape gear.</p>
+          </div>
+          <div class="mono" id="shop-result-count" style="font-size:0.84rem;color:var(--text-secondary);"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="filter-tabs" id="shop-category-tabs" role="tablist" aria-label="Product Categories"></div>
+          <div class="shop-controls">
+            <label for="shop-search-input" class="sr-only">Filter products</label>
+            <input type="search" id="shop-search-input" class="form-input" placeholder="Filter by keyword (14mm, Ti, BIC...)" style="width:240px;">
+            <label for="shop-sort-select" class="sr-only">Sort products</label>
+            <select id="shop-sort-select" class="form-select" style="width:190px;">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-4" id="shop-products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/age-gate.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/quick-view.js" defer></script>
+  <script src="js/header.js" defer></script>
+  <script src="js/footer.js" defer></script>
+  <script src="js/shop.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

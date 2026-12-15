@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUBE-1 — Cube Water Pipe with Modular Induction Top | SmokeSesh</title>
+  <meta name="description" content="Full technical specifications, 5-preset RTD induction simulator, 16-color IP68 RGB puck demo, and 10-part exploded explorer for the SmokeSesh CUBE-1.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/age-gate.css">
+  <link rel="stylesheet" href="css/cart.css">
+  <link rel="stylesheet" href="css/product.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content">
+    <!-- Hero Gallery & Purchase Configurator -->
+    <section class="pdp-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> <span>/</span>
+          <a href="shop.html?cat=Cube%20Systems">Cube Systems</a> <span>/</span>
+          <span>CUBE-1 Flagship</span>
+        </div>
+
+        <div class="pdp-grid">
+          <div class="pdp-gallery">
+            <div class="pdp-main-img" id="pdp-main-img-wrap">
+              <img id="pdp-main-img" src="assets/images/cube-hero.jpg" alt="SmokeSesh CUBE-1 Cube Water Pipe with Modular Induction Top">
+            </div>
+            <div class="pdp-thumbs">
+              <button type="button" class="pdp-thumb is-active" data-gallery-src="assets/images/cube-hero.jpg" data-blueprint="false" aria-label="View CUBE-1 Studio Photo">
+                <img src="assets/images/cube-hero.jpg" alt="CUBE-1 Hero">
+              </button>
+              <button type="button" class="pdp-thumb pdp-thumb--blueprint" data-gallery-src="assets/images/cube-exploded.jpg" data-blueprint="true" aria-label="View Exploded Architecture Diagram">
+                <img src="assets/images/cube-exploded.jpg" alt="CUBE-1 Exploded Diagram">
+              </button>
+              <button type="button" class="pdp-thumb" data-gallery-src="assets/images/tactical-case.jpg" data-blueprint="false" aria-label="View Tactical EVA Travel Case">
+                <img src="assets/images/tactical-case.jpg" alt="CUBE-1 Tactical Case">
+              </button>
+            </div>
+          </div>
+
+          <div class="pdp-config" id="cube-configurator"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Overview -->
+    <section class="section-sm reveal" style="border-top:1px solid var(--border-subtle);background:rgba(18,20,26,0.5);">
+      <div class="container">
+        <div class="section-eyebrow">1. System Overview</div>
+        <h2 class="section-title" style="margin-bottom:12px;">Dual-Mode 14mm Cube Architecture</h2>
+        <p style="color:var(--text-secondary);max-width:78ch;font-size:1.02rem;">
+          A compact, portable desktop cube water pipe system featuring a heavy-wall clear acrylic water chamber, a CNC-machined crimson anodized aluminum top lid, a submersible 16-color RGB LED lighting puck, and a flexible coiled hose assembly. The central 14mm top port accepts either a traditional bowl/Heat Management Device (HMD) or a drop-in, self-contained modular electromagnetic induction heating top piece.
+        </p>
+      </div>
+    </section>
+
+    <!-- Interactive Simulators: 5-Preset Induction + 16-Color IP68 RGB Puck -->
+    <section class="section reveal" id="simulators-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow section-eyebrow--cyan">Interactive Hardware Labs</div>
+            <h2 class="section-title">Dial In Your Induction &amp; RGB Session</h2>
+            <p class="section-subtitle">Test all 5 contact-RTD induction presets (350°F–600°F) across Titanium or Quartz cups, and preview the IP68 10-LED submersible puck with its 16-color IR remote modes.</p>
+          </div>
+        </div>
+
+        <div class="sim-grid">
+          <div class="induction-sim-card">
+            <h3 style="font-size:1.18rem;margin-bottom:14px;">3. Modular Induction Top Simulator</h3>
+            <div id="induction-sim-pdp"></div>
+          </div>
+
+          <div class="induction-sim-card">
+            <h3 style="font-size:1.18rem;margin-bottom:14px;">16-Color IP68 RGB Puck Controller</h3>
+            <div id="rgb-puck-simulator"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Affordability Engineering Trade-Offs -->
+    <section class="section-sm reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Smart Engineering</div>
+            <h2 class="section-title">Affordability Engineering Trade-Offs</h2>
+            <p class="section-subtitle">Every cost decision keeps replacement wear parts affordable and serviceable without sacrificing electromagnetic precision.</p>
+          </div>
+        </div>
+        <div class="grid-2" id="affordability-tradeoffs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Exploded Diagram Interactive Explorer (Blueprint Light Card) -->
+    <section class="section reveal" id="exploded-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">4. Exploded Component List (Top to Bottom)</div>
+            <h2 class="section-title">Click Any Layer To Inspect Specs</h2>
+            <p class="section-subtitle">Ten precision components engineered for zero coil-to-material contact, air-tight O-ring sealing, and fast disassembly.</p>
+          </div>
+        </div>
+
+        <div class="blueprint-shell">
+          <div class="blueprint-diagram-box">
+            <img src="assets/images/cube-exploded.jpg" alt="Exploded component diagram of the SmokeSesh CUBE-1 from magnetic carb cap to threaded waterproof base cap">
+          </div>
+          <div class="exploded-list" id="exploded-parts-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Specification Tables -->
+    <section class="section reveal" id="specs-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow section-eyebrow--cyan">2 &amp; 3. Verified Technical Specifications</div>
+            <h2 class="section-title">Complete Hardware Telemetry</h2>
+          </div>
+          <a href="support.html" class="btn btn-ghost">View Cleaning &amp; Care Guide &rarr;</a>
+        </div>
+
+        <div class="grid-2" style="align-items:start;">
+          <div class="spec-table-card">
+            <div class="spec-table-card__head">
+              <h3 style="font-size:1.15rem;">Core Base System Specifications</h3>
+              <span class="badge badge--crimson">CUBE-1 Base</span>
+            </div>
+            <table class="spec-table">
+              <tbody id="cube-base-specs-body"></tbody>
+            </table>
+          </div>
+
+          <div class="spec-table-card">
+            <div class="spec-table-card__head">
+              <h3 style="font-size:1.15rem;">Induction Top-Piece Specifications</h3>
+              <span class="badge badge--cyan">14mm Drop-In</span>
+            </div>
+            <table class="spec-table">
+              <tbody id="cube-induction-specs-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portable Travel Kit Contents -->
+    <section class="section reveal" id="travel-kit-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">5. Portable Travel Kit Contents</div>
+            <h2 class="section-title">Everything Inside The Tactical EVA Case</h2>
+            <p class="section-subtitle">Ready out of the box for both induction concentrates/botanicals and traditional coconut-coal HMD hookah sessions.</p>
+          </div>
+          <button type="button" class="btn btn-primary" data-add-to-cart="cube-1-kit">Add Complete Kit — $249</button>
+        </div>
+
+        <div class="grid-3" id="travel-kit-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/catalog-data.js" defer></script>
+  <script src="js/age-gate.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/quick-view.js" defer></script>
+  <script src="js/header.js" defer></script>
+  <script src="js/footer.js" defer></script>
+  <script src="js/cube-interactive.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+/* ==========================================================================
+   SmokeSesh Design Tokens — Obsidian Hardware × Crimson Anodized Precision
+   ========================================================================== */
+
+:root {
+  /* Core Surfaces */
+  --bg-obsidian: #0A0B0E;
+  --bg-charcoal: #12141A;
+  --bg-elevated: #181B23;
+  --bg-elevated-2: #1E222D;
+  --bg-glass: rgba(18, 20, 26, 0.82);
+  --bg-glass-heavy: rgba(10, 11, 14, 0.92);
+
+  /* Blueprint / Technical Light Card */
+  --bg-blueprint: #EEF1F5;
+  --bg-blueprint-card: #FFFFFF;
+  --ink-blueprint: #0F172A;
+  --ink-blueprint-muted: #475569;
+  --border-blueprint: rgba(15, 23, 42, 0.12);
+
+  /* Brand & Hardware Accents */
+  --crimson: #D92638;
+  --crimson-hover: #F0384B;
+  --crimson-deep: #8C1622;
+  --crimson-glow: rgba(217, 38, 56, 0.28);
+  --crimson-soft: rgba(217, 38, 56, 0.12);
+
+  /* Induction & Tech Accents */
+  --cyan: #22D3EE;
+  --cyan-hover: #38BDF8;
+  --cyan-glow: rgba(34, 211, 238, 0.26);
+  --cyan-soft: rgba(34, 211, 238, 0.12);
+
+  /* Charity & Impact Accents */
+  --emerald: #10B981;
+  --emerald-hover: #34D399;
+  --emerald-glow: rgba(16, 185, 129, 0.24);
+  --emerald-soft: rgba(16, 185, 129, 0.12);
+
+  /* Status Accents */
+  --amber: #F59E0B;
+  --amber-soft: rgba(245, 158, 11, 0.14);
+
+  /* Typography Ink */
+  --text-primary: #F4F5F7;
+  --text-secondary: #9CA3AF;
+  --text-muted: #6B7280;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  /* Font Families */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.65);
+  --shadow-crimson: 0 10px 30px rgba(217, 38, 56, 0.32);
+  --shadow-cyan: 0 10px 28px rgba(34, 211, 238, 0.22);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 160ms var(--ease-out);
+  --transition-med: 260ms var(--ease-out);
+  --transition-slow: 420ms var(--ease-out);
+
+  /* Layout */
+  --container-max: 1280px;
+  --header-height: 76px;
+  --announcement-height: 36px;
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-header: 100;
+  --z-search: 150;
+  --z-drawer: 200;
+  --z-modal: 300;
+  --z-toast: 500;
+  --z-age-gate: 9999;
+}
