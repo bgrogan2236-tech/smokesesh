@@ -149,17 +149,6 @@
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
     });
-
-    var supportForm = document.getElementById('support-contact-form');
-    if (supportForm) {
-      supportForm.addEventListener('submit', function (e) {
-        e.preventDefault();
-        if (SS.Toast) {
-          SS.Toast.show('Support ticket submitted! Our hardware team responds within 24 hours.');
-        }
-        supportForm.reset();
-      });
-    }
   }
 
   SS.Pages = {
@@ -169,6 +158,9 @@
       renderCategoryGrid('dab-rigs-grid', 'Dab Rigs & Parts');
       renderCategoryGrid('hookah-gear-grid', 'Hookah Gear');
       renderCategoryGrid('vape-hardware-grid', 'Vape Hardware');
+      renderCategoryGrid('cartridge-tips-grid', 'Cartridge Tips');
+      renderCategoryGrid('empty-cartridges-grid', 'Empty Cartridges');
+      renderCategoryGrid('dab-cleaner-grid', 'Dab Cleaners');
       initTokerPokerAnatomy();
       initModularityExplorer();
       initFaqAndSupport();

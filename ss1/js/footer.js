@@ -23,7 +23,7 @@
       '      <p class="footer-brand__desc">Precision-machined smoking accessories, modular induction hardware, Toker Pokers, dab rigs, hookah setups, and vape gear — built with purpose.</p>' +
       '      <div class="footer-pledge-box">' +
       '        <span style="font-size:1.1rem;" aria-hidden="true">&#10003;</span>' +
-      '        <span><strong>10% Freedom Pledge:</strong> Every order directly supports cannabis expungement, harm reduction, and clean water relief.</span>' +
+      '        <span><strong>10% Freedom Pledge:</strong> Demo checkout shows how a pledge could be calculated.</span>' +
       '      </div>' +
       '    </div>' +
       '    <div>' +
@@ -35,6 +35,7 @@
       '        <li><a href="dab-hookah.html">Dab Rigs &amp; 14mm Parts</a></li>' +
       '        <li><a href="dab-hookah.html#hookah-section">Hookah Bowls, HMDs &amp; Hoses</a></li>' +
       '        <li><a href="vapes.html">510 &amp; Portable Vapes</a></li>' +
+      '        <li><a href="vapes.html#wholesale">Dispensary Wholesale</a></li>' +
       '      </ul>' +
       '    </div>' +
       '    <div>' +
@@ -65,12 +66,12 @@
       '    </div>' +
       '  </div>' +
       '  <div class="footer-compliance">' +
-      '    <p class="footer-compliance__text"><strong>21+ Age Compliance &amp; Intended Use:</strong> SmokeSesh products are sold strictly to adults 21 years of age or older for legal botanical, aromatherapy, and tobacco-alternative use. Always clean lifted-out titanium/quartz cups with isopropyl alcohol, and clean optical PMMA acrylic tanks with warm soapy water only.</p>' +
+      '    <p class="footer-compliance__text"><strong>21+ Age Compliance &amp; Intended Use:</strong> This demo is intended for adults 21 years of age or older for legal botanical, aromatherapy, and tobacco-alternative use. Always clean lifted-out titanium/quartz cups with isopropyl alcohol, and clean optical PMMA acrylic tanks with warm soapy water only.</p>' +
       '    <button type="button" class="btn btn-ghost btn-sm" id="reset-age-gate-btn">Reset 21+ Gate</button>' +
       '  </div>' +
       '  <div class="footer-bottom">' +
-      '    <span>&copy; 2026 SmokeSesh Hardware Co. All rights reserved.</span>' +
-      '    <span class="mono" style="font-size:0.75rem;">CUBE-1 REV A • 14mm UNIVERSAL • 10% CHARITY PLEDGE</span>' +
+      '    <span>&copy; 2026 MattyJacks LLC. Demo website prepared by Brian and Matt.</span>' +
+      '    <span class="mono" style="font-size:0.75rem;"><a href="privacy-policy.html">Privacy Policy</a> &middot; <a href="terms-of-service.html">Terms of Service</a> &middot; <a href="mailto:Matt@MattyJacks.com">Matt@MattyJacks.com</a></span>' +
       '  </div>' +
       '</div>';
 
@@ -80,7 +81,7 @@
         e.preventDefault();
         var input = document.getElementById('footer-email');
         if (input && input.value.trim()) {
-          if (SS.Toast) SS.Toast.show('Subscribed to SmokeSesh Dispatch & Impact Reports.');
+          if (SS.Toast) SS.Toast.show('Demo signup complete. Your email was not sent.');
           input.value = '';
         }
       });

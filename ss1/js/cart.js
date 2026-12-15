@@ -309,25 +309,22 @@
     var cause = getSelectedCause();
 
     body.innerHTML =
-      '<span class="badge badge--emerald">21+ Verified Checkout • 10% Freedom Impact</span>' +
-      '<h2 style="margin-top:12px;">Complete Your SmokeSesh Order</h2>' +
-      '<p style="color:var(--text-secondary);font-size:0.9rem;margin-top:4px;">Static demo checkout — no payment is processed, and your Charity Impact Certificate is generated instantaneously.</p>' +
+      '<span class="badge badge--emerald">SmokeSesh Demo Checkout</span>' +
+      '<h2 style="margin-top:12px;">Email Your Cart</h2>' +
+      '<p style="color:var(--text-secondary);font-size:0.9rem;margin-top:4px;">Open an email draft addressed to Matt@MattyJacks.com with your cart details. Review and send it from your email app.</p>' +
       '<div class="checkout-grid">' +
       '  <form id="sim-checkout-form">' +
-      '    <div class="form-field"><label for="co-name">Full Name (21+ Adult Signature)</label><input id="co-name" class="form-input" required placeholder="Alex Rivera"></div>' +
-      '    <div class="form-field"><label for="co-email">Receipt &amp; Impact Certificate Email</label><input id="co-email" type="email" class="form-input" required placeholder="alex@example.com"></div>' +
-      '    <div class="form-field"><label for="co-address">Shipping Address</label><input id="co-address" class="form-input" required placeholder="742 Evergreen Ave, Denver CO 80202"></div>' +
-      '    <div class="form-field"><label for="co-cause">Direct 10% Donation To</label><select id="co-cause" class="form-select">' +
+      '    <div class="form-field"><label for="co-cause">Preferred Charity (Demo)</label><select id="co-cause" class="form-select">' +
       (SS.CHARITY_CAUSES || [])
         .map(function (c) {
           return '<option value="' + c.id + '"' + (c.id === cause.id ? ' selected' : '') + '>' + c.name + ' (' + c.short + ')</option>';
         })
         .join('') +
       '    </select></div>' +
-      '    <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Place Order (' + formatMoney(totals.total) + ')</button>' +
+      '    <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Open Email to Matt</button>' +
       '  </form>' +
       '  <div class="card" style="background:var(--bg-obsidian);">' +
-      '    <div class="section-eyebrow section-eyebrow--emerald">Order &amp; Charity Summary</div>' +
+      '    <div class="section-eyebrow section-eyebrow--emerald">Demo Cart Summary</div>' +
       '    <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px;">' +
       state.items
         .map(function (it) {
@@ -338,7 +335,7 @@
       '    <div style="border-top:1px solid var(--border-subtle);padding-top:12px;display:flex;flex-direction:column;gap:6px;font-size:0.88rem;">' +
       '      <div style="display:flex;justify-content:space-between;"><span>Subtotal</span><span class="mono">' + formatMoney(totals.subtotal) + '</span></div>' +
       '      <div style="display:flex;justify-content:space-between;"><span>Shipping</span><span class="mono">' + (totals.shipping === 0 ? 'FREE' : formatMoney(totals.shipping)) + '</span></div>' +
-      '      <div style="display:flex;justify-content:space-between;color:#34D399;font-weight:700;"><span>10% Freedom Donation</span><span class="mono">' + formatMoney(totals.charity) + '</span></div>' +
+      '      <div style="display:flex;justify-content:space-between;color:#34D399;font-weight:700;"><span>Estimated 10% Charity Amount</span><span class="mono">' + formatMoney(totals.charity) + '</span></div>' +
       '      <div style="display:flex;justify-content:space-between;font-size:1.08rem;font-weight:700;padding-top:6px;"><span>Total</span><span class="mono">' + formatMoney(totals.total) + '</span></div>' +
       '    </div>' +
       '  </div>' +
@@ -348,31 +345,27 @@
 
     document.getElementById('sim-checkout-form').addEventListener('submit', function (e) {
       e.preventDefault();
-      var chosenId = document.getElementById('co-cause').value;
-      state.causeId = chosenId;
-      var chosen = getSelectedCause();
-      var orderCode = 'SS-' + Math.floor(100000 + Math.random() * 900000);
-      var donated = formatMoney(totals.charity);
-
-      state.items = [];
+      state.causeId = document.getElementById('co-cause').value;
       saveState();
-      renderDrawer();
-
-      body.innerHTML =
-        '<div style="text-align:center;padding:12px 0;">' +
-        '  <span class="badge badge--emerald">Order Confirmed • ' + orderCode + '</span>' +
-        '  <h2 style="margin-top:14px;">Thank You for Fueling Freedom</h2>' +
-        '  <p style="color:var(--text-secondary);max-width:48ch;margin:10px auto 22px;">Your SmokeSesh hardware order has been logged in this demo storefront.</p>' +
-        '  <div class="card" style="background:rgba(16,185,129,0.1);border-color:rgba(16,185,129,0.4);max-width:460px;margin:0 auto 24px;text-align:left;">' +
-        '    <div class="section-eyebrow section-eyebrow--emerald">Charity Impact Certificate</div>' +
-        '    <div style="font-size:1.5rem;font-family:var(--font-mono);font-weight:700;color:#34D399;">' + donated + ' Allocated</div>' +
-        '    <p style="font-size:0.88rem;color:var(--text-secondary);margin-top:6px;">Designated Cause: <strong style="color:var(--text-primary);">' + chosen.name + '</strong></p>' +
-        '  </div>' +
-        '  <button type="button" class="btn btn-primary" id="checkout-done-btn">Continue Exploring SmokeSesh</button>' +
-        '</div>';
-
-      document.getElementById('checkout-done-btn').addEventListener('click', closeCheckoutModal);
-      SS.Toast.show('Order ' + orderCode + ' confirmed! ' + donated + ' allocated to charity.');
+      var items = state.items.map(function (item) {
+        return item.qty + ' x ' + item.name + ' (' + item.variant + ') — ' + formatMoney(item.price * item.qty);
+      });
+      var message = [
+        'Hi Matt,',
+        '',
+        'I would like to inquire about the following SmokeSesh items:',
+        ''
+      ].concat(items, [
+        '',
+        'Demo subtotal: ' + formatMoney(totals.subtotal),
+        'Estimated shipping: ' + formatMoney(totals.shipping),
+        'Demo total: ' + formatMoney(totals.total),
+        'Preferred charity: ' + getSelectedCause().name,
+        '',
+        'Please confirm availability and pricing.'
+      ]).join('\r\n');
+      window.location.href = 'mailto:Matt@MattyJacks.com?subject=' +
+        encodeURIComponent('SmokeSesh cart inquiry') + '&body=' + encodeURIComponent(message);
     });
   }
 

@@ -19,7 +19,7 @@
     var grid = document.getElementById('shop-products-grid');
     if (!grid || !SS.PRODUCTS) return;
 
-    var categories = ['All', 'Cube Systems', 'Toker Poker', 'Dab Rigs & Parts', 'Hookah Gear', 'Vape Hardware'];
+    var categories = ['All', 'Cube Systems', 'Toker Poker', 'Dab Rigs & Parts', 'Hookah Gear', 'Vape Hardware', 'Cartridge Tips', 'Empty Cartridges', 'Dab Cleaners'];
     var tabsEl = document.getElementById('shop-category-tabs');
     var searchEl = document.getElementById('shop-search-input');
     var sortEl = document.getElementById('shop-sort-select');

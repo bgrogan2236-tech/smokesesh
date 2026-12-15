@@ -62,7 +62,7 @@
       '  <div class="container announcement-bar__inner">' +
       '    <div class="announcement-bar__msg">' +
       '      <span class="announcement-bar__dot" aria-hidden="true"></span>' +
-      '      <span><strong>10% of Every Order</strong> funds freedom &amp; community relief charities • Free tactical shipping $99+</span>' +
+      '      <span><strong>Demo website prepared by Brian and Matt.</strong> Operated by MattyJacks LLC.</span>' +
       '    </div>' +
       '    <div class="announcement-bar__meta">' +
       '      <span><strong style="color:#FF6B78;">21+</strong> Verified Hardware</span>' +
